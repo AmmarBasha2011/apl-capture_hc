@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة capture_hc للغة APL
 
 مكتبة capture_hc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `capture_hc`.
